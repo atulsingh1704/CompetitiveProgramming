@@ -1,0 +1,73 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Box",
+      "request": "launch",
+      "mainClass": "Box",
+      "projectName": "CP1000_18499205"
+    },
+    {
+      "type": "java",
+      "name": "MexorMixUp",
+      "request": "launch",
+      "mainClass": "MexorMixUp",
+      "projectName": "CP1000_18499205"
+    },
+    {
+      "type": "java",
+      "name": "Practice",
+      "request": "launch",
+      "mainClass": "Practice",
+      "projectName": "CP1000_18499205"
+    },
+    {
+      "type": "java",
+      "name": "pr",
+      "request": "launch",
+      "mainClass": "pr",
+      "projectName": "CP1000_18499205"
+    },
+    {
+      "type": "java",
+      "name": "pracatice",
+      "request": "launch",
+      "mainClass": "pracatice",
+      "projectName": "CP1000_18499205"
+    },
+    {
+      "type": "java",
+      "name": "Count",
+      "request": "launch",
+      "mainClass": "Count",
+      "projectName": "CP1000_18499205"
+    },
+    {
+      "type": "java",
+      "name": "recursionPractice",
+      "request": "launch",
+      "mainClass": "recursionPractice",
+      "projectName": "CP1000_18499205"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "d:/CP1000",
+      "program": "d:/CP1000/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

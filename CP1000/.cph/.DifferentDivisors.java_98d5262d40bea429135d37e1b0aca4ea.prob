@@ -1,0 +1,1 @@
+{"name":"Local: DifferentDivisors","url":"d:\\CP1000\\DifferentDivisors.java","tests":[{"id":1745204703043,"input":"3\n1\n2\n381\n","output":"6\n15\n294527"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\DifferentDivisors.java","group":"local","local":true}

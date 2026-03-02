@@ -1,0 +1,1 @@
+{"name":"Local: MoveBrackets","url":"d:\\CP1000\\MoveBrackets.java","tests":[{"id":1754417331669,"input":"4\n2\n)(\n4\n()()\n8\n())()()(\n10\n)))((((())\n","output":"1\n0\n1\n3\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\MoveBrackets.java","group":"local","local":true}

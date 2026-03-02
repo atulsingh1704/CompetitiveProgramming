@@ -1,0 +1,1 @@
+{"name":"Local: StrangePartition","url":"d:\\CP900\\StrangePartition.java","tests":[{"id":1729583173308,"input":"2\n3 3\n3 6 9\n3 3\n6 4 11\n","output":"6 6\n7 8\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP900\\StrangePartition.java","group":"local","local":true}

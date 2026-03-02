@@ -1,0 +1,1 @@
+{"name":"Local: AddorDivide","url":"d:\\CP1000\\AddorDivide.java","tests":[{"id":1744954754544,"input":"7\n9 2\n1337 1\n1 1\n50000000 4\n991026972 997\n1234 5678\n571787 83\n","output":"4\n9\n2\n12\n3\n1\n4\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\AddorDivide.java","group":"local","local":true}

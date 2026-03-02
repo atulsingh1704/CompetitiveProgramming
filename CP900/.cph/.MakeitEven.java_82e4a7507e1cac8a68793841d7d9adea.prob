@@ -1,0 +1,1 @@
+{"name":"Local: MakeitEven","url":"d:\\CP900\\MakeitEven.java","tests":[{"id":1729223161563,"input":"7\n1\n2\n3\n12\n12345\n15116544\n387420489\n","output":"0\n-1\n2\n-1\n-1\n12\n36\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP900\\MakeitEven.java","group":"local","local":true}

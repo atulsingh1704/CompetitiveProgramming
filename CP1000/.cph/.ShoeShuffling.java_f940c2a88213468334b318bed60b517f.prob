@@ -1,0 +1,1 @@
+{"name":"Local: ShoeShuffling","url":"d:\\CP1000\\ShoeShuffling.java","tests":[{"id":1743497825160,"input":"2\n5\n1 1 1 1 1\n6\n3 6 8 13 15 21\n","output":"5 1 2 3 4 \n-1\n\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\ShoeShuffling.java","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: YogurtSale","url":"d:\\CP1000\\YogurtSale.java","tests":[{"id":1742959504002,"input":"4\n2 5 9\n3 5 9\n3 5 11\n4 5 11\n","output":"9\n14\n15\n20\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\YogurtSale.java","group":"local","local":true}

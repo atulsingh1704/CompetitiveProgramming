@@ -1,0 +1,1 @@
+{"name":"Local: ExpensiveNumber","url":"d:\\CP1000\\ExpensiveNumber.java","tests":[{"id":1744125181282,"input":"4\n666\n13700\n102030\n7\n","output":"2\n4\n3\n0\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\ExpensiveNumber.java","group":"local","local":true}

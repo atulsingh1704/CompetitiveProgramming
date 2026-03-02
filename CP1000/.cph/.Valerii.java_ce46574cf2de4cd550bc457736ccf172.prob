@@ -1,0 +1,1 @@
+{"name":"Local: Valerii","url":"d:\\CP1000\\Valerii.java","tests":[{"id":1753790258519,"input":"2\n6\n4 3 0 1 2 0\n2\n2 5\n","output":"YES\nNO\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\Valerii.java","group":"local","local":true}

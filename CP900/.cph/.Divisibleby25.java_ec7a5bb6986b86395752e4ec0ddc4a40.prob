@@ -1,0 +1,1 @@
+{"name":"Local: Divisibleby25","url":"d:\\CP900\\Divisibleby25.java","tests":[{"id":1729407449964,"input":"6\n100\n71345\n3259\n50555\n2050047\n205\n","output":"0\n3\n1\n3\n2\n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP900\\Divisibleby25.java","group":"local","local":true}

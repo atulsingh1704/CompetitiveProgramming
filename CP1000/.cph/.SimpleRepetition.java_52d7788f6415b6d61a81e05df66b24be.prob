@@ -1,0 +1,1 @@
+{"name":"Local: SimpleRepetition","url":"d:\\CP1000\\SimpleRepetition.java","tests":[{"id":1744127894133,"input":"4\n52 3\n6 7\n7 1\n1 7\n","output":"NO\nNO\nYES\nNO\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\SimpleRepetition.java","group":"local","local":true}

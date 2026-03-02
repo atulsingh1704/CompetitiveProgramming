@@ -1,0 +1,1 @@
+{"name":"Local: BasketballTogether","url":"d:\\CP1000\\BasketballTogether.java","tests":[{"id":1743393086034,"input":"6 310\n50 50 50 50 60 50 \n","output":"1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP1000\\BasketballTogether.java","group":"local","local":true}

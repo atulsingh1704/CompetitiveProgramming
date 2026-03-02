@@ -1,0 +1,1 @@
+{"name":"Local: G01Game","url":"d:\\CP900\\G01Game.java","tests":[{"id":1729659762806,"input":"3\n01\n1111\n0011\n","output":"DA\nNET\nNET\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CP900\\G01Game.java","group":"local","local":true}
